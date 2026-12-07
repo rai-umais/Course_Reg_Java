@@ -50,7 +50,7 @@ public class TempMain {
         try(Session newSession = sessionFactory.openSession())
         {
             dept = newSession.get(Department.class, Computing.getId());
-            Hibernate.initialize(dept.getCourses());   // import org.hibernate.Hibernate            Hibernate.initialize(dept.getCourses());   // import org.hibernate.Hibernate
+            Hibernate.initialize(dept.getCourses());   // import org.hibernate.Hibernate
             if (dept != null)
             {
                 System.out.println("Department with ID: "+ Computing.getId() + " found, Details include: ");
